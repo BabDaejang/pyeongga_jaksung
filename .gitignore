@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# IDEs and editors
+.vscode/
+.idea/
+.claude/
